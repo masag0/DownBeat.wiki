@@ -14,7 +14,7 @@
 * SessionFormContainer
   * SessionForm
 
-## Dashboard
+## Browse
 
 * CategoryNav
 * FeaturedScrollContainer
