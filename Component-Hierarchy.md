@@ -35,3 +35,12 @@
   * TrackList
     * TrackListItemContainer
       * TrackListItem
+
+## Artist
+
+* AlbumContainer
+  * Album
+    * TrackListContainer
+      * TrackList
+        * TrackListItemContainer
+          * TrackListItem
