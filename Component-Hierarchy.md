@@ -31,19 +31,19 @@
 
 ## Playlist
 
-* TrackListContainer
-  * TrackList
-    * TrackListItemContainer
-      * TrackListItem
+* SongListContainer
+  * SongList
+    * SongContainer
+      * SongItem
 
 ## Artist
 
 * AlbumContainer
   * Album
-    * TrackListContainer
-      * TrackList
-        * TrackListItemContainer
-          * TrackListItem
+    * SongListContainer
+      * SongList
+        * SongContainer
+          * Song
 
 ## User
 
@@ -59,4 +59,3 @@
     * Artists
     * Playlists
     * Profiles
-
