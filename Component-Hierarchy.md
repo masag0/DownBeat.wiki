@@ -44,3 +44,19 @@
       * TrackList
         * TrackListItemContainer
           * TrackListItem
+
+## User
+
+* UserContainer
+  * User
+    * Followers
+
+## Search
+
+* SearchIndexContainer
+  * SearchIndex
+    * Songs
+    * Artists
+    * Playlists
+    * Profiles
+
