@@ -1,13 +1,22 @@
 {
   entities: {
-
+    playlists: {
+      songs: {
+      }
+    },
+    artists: {
+      albums: {
+         songs : {
+         }
+      }
+    }
   },
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    playlistForm: ["playlist title cannot be blank"],
   },
   session: {
     id: 57,
