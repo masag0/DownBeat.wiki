@@ -8,4 +8,6 @@ Welcome to the DownBeat wiki!
 
 [Routes](https://github.com/masag0/DownBeat/wiki/Routes)
 
-[Sample List](https://github.com/masag0/DownBeat/wiki/Sample-List)
+[Sample State](https://github.com/masag0/DownBeat/wiki/Sample-State)
+
+[Wireframes](https://github.com/masag0/DownBeat/wiki/Wireframes)
