@@ -14,3 +14,11 @@
 * SessionFormContainer
   * SessionForm
 
+## Dashboard
+
+* CategoryNav
+* FeaturedScrollContainer
+  * FeaturedScroll
+* GenresAndMoodsContainer
+  * GenresAndMoods
+
