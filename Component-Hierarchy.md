@@ -1,6 +1,6 @@
 # Downbeat Component Hierarchy
 
-##General 
+## General 
 
 * App
   * Top Nav
