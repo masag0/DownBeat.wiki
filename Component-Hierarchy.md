@@ -6,7 +6,7 @@
   * TopNav
   * LeftNav
   * RightNav
-  * BottomAudioPlayer
+  * FooterAudioPlayer
   * MainPage
 
 ## Session
@@ -22,3 +22,4 @@
 * GenresAndMoodsContainer
   * GenresAndMoods
 
+## 
