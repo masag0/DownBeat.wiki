@@ -3,8 +3,14 @@
 ## General 
 
 * App
-  * Top Nav
-  * Left Nav
-  * Right Nav
-  * Bottom Audio Player
+  * TopNav
+  * LeftNav
+  * RightNav
+  * BottomAudioPlayer
+  * MainPage
+
+## Session
+
+* SessionFormContainer
+  * SessionForm
 
