@@ -1,14 +1,25 @@
 {
   entities: {
     playlists: {
-      songs: {
-      }
+      author: 'Eddy',
+      followers: ['user1', 'user2'],
+      songs: ['song1', 'song2', 'song3'],
+      description: 'this playlist is awesome'
     },
     artists: {
-      albums: {
-         songs : {
-         }
-      }
+      name: 'Snarky Puppy',
+      albums: ['We Like It Here','Ground Up','Culcha Vulcha'],
+      genres: ['jazz','instrumental','fusion']
+      
+      
+    },
+    albums: {
+      title: 'We Like It Here',
+      genres: ['jazz','instrumental','fusion'],
+      songs: [
+    },
+    songs: {
+
     }
   },
   ui: {
