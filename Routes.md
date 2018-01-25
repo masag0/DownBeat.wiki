@@ -17,26 +17,26 @@
 
 # API Endpoints
 
-## Users
+### Users
 * `GET /api/users`
 * `GET /api/users/:userId`
 * `POST /api/users`
 
-## Playlists
+### Playlists
 * `GET /api/users/:userId/playlists`
 * `GET /api/playlists/:playlistId`
 * `POST /api/playlists`
 
-## Artists
+### Artists
 * `GET /api/artists`
 * `GET /api/artists/:artistId`
 
-## Albums
+### Albums
 * `GET /api/albums/`
 * `GET /api/artists/:artistId/albums`
 * `GET /api/albums/:albumId`
 
-## Songs
+### Songs
 * `GET /api/albums/:albumId/songs`
 * `GET /api/songs`
 * `GET /api/songs/:songId`
