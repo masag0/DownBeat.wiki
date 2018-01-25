@@ -4,7 +4,7 @@
       id: 5,
       author: 'Eddy',
       followers: ['user1', 'user2'],
-      songs: ['song1', 'song2', 'song3'],
+      song_ids: ['3', '200', '13'],
       description: 'this playlist is awesome',
       song_count: 10,
       follower_count: 5
@@ -12,7 +12,7 @@
     artists: {
       id: 3
       name: 'Snarky Puppy',
-      albums: ['We Like It Here','Ground Up','Culcha Vulcha'],
+      album_ids: ['1','5','20'],
       genres: ['jazz','instrumental','fusion'],
       image_url: 'http://someimageurl.com'
     },
@@ -21,7 +21,7 @@
       title: 'We Like It Here',
       artist: 'Snarky Puppy',
       genres: ['jazz','instrumental','fusion'],
-      songs: ['Lingus','Shofukan','Outlier']
+      song_ids: [3,6,200],
       year: 2014,
       image_url: 'http://someimageurl.com',
       count: 10
