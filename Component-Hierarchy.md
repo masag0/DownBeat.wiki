@@ -49,7 +49,8 @@
 
 * UserContainer
   * User
-    * Followers
+    * FriendContainer
+      * Friend
 
 ## Search
 
@@ -57,6 +58,7 @@
   * SearchIndex
     * Songs
     * Artists
+    * Albums
     * Playlists
     * Profiles
 
