@@ -33,7 +33,6 @@
 * `PATCH /api/playlists/:playlistId`
 
 ### Playlist Follows
-* `GET /api/playlistfollows/:followId`
 * `POST /api/playlistfollows`
 * `DELETE /api/playlistfollows/:followId`
 
@@ -54,3 +53,14 @@
 
 ### Search
 * `GET /api/search/?query=<query_string>`
+
+### Friend Addition
+* `POST /api/friendadditions`
+* `DELETE /api/friendadditions/:friendadditionId`
+
+### Friend List
+* `GET /api/friendlists/:friendlistId`
+* `POST /api/friendlists`
+* `DELETE /api/friendlists/:friendlistId`
+* `PATCH /api/friendlists/:friendlistId`
+
