@@ -1,1 +1,10 @@
-id | title | description | genre | duration | year | artist_id | img_url | created_at | updated_at 
+Column | Data Type | Details |
+---| ---| ---|
+id | 
+title | 
+description | 
+genre | 
+duration | 
+year |
+artist_id | 
+img_url |
