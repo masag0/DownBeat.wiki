@@ -1,2 +1,2 @@
 ### Wireframes
-![](https://drive.google.com/open?id=1-_f4q5LHvh7yN3-ehLoiZbaHHqP_aKnq)
+![](https://github.com/masag0/DownBeat/raw/master/app/assets/images/Browse.png)
