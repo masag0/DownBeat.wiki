@@ -1,1 +1,1 @@
-Database Schema
+id | title | description | genre | duration | year | artist_id | img_url | created_at | updated_at 
