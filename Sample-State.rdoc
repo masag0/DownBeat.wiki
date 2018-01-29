@@ -39,12 +39,19 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Invalid username/password combination"],
     playlistForm: ["playlist title cannot be blank"],
   },
   session: {
     id: 57,
     username: "guest",
     img_url: "https://facebook.com/something"
+  },
+  playing: {
+    songId: 3,
+    songIdQueue: [1,4,5,6,10],
+    currentPlayTime: 55,
+    status: 'PLAYING',
+    options: ['shuffle', 'repeat']
   }
 }
