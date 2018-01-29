@@ -18,7 +18,6 @@
 # API Endpoints
 
 ### Users
-* `GET /api/users`
 * `GET /api/users/:userId`
 * `POST /api/users`
 
@@ -26,6 +25,13 @@
 * `GET /api/users/:userId/playlists`
 * `GET /api/playlists/:playlistId`
 * `POST /api/playlists`
+* `DELETE /api/playlists/:playlistId`
+* `PATCH /api/playlists/:playlistId`
+
+### Playlist Follows
+* `GET /api/playlistfollows/:followId`
+* `POST /api/playlistfollows`
+* `DELETE /api/playlistfollows/:followId`
 
 ### Artists
 * `GET /api/artists`
@@ -41,3 +47,7 @@
 * `GET /api/songs`
 * `GET /api/songs/:songId`
 * `GET /api/playlists/:playlistId/songs`
+
+### Sessions
+* `POST /api/sessions`
+* `DELETE /api/sessions`
