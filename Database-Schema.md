@@ -2,7 +2,7 @@
 Column | Data Type | Details |
 ---| ---| ---|
 id | integer | required, primary key
-name | string |
+name | string | required, indexed
 description | text |
 genre | string |
 img_url | string |
@@ -10,81 +10,52 @@ img_url | string |
 ### Albums
 Column | Data Type | Details |
 ---| ---| ---|
-id | integer |
-title | string | 
+id | integer | required, primary key
+title | string | required, indexed
 description | text |
 genre | string |
-duration | integer |
-year | integer |
-artist_id | integer |
+duration | integer | required
+year | integer | required
+artist_id | integer | required
 img_url | string |
 
 ### Songs
 Column | Data Type | Details |
 ---| ---| ---|
-id | 
-title | 
-link | 
-duration | 
-album_id |
+id | integer | required, primary key
+title | string | required, indexed
+link | string | required
+duration | integer | required
+album_id | integer | required
 
 ### Playlists
 Column | Data Type | Details |
 ---| ---| ---|
-id | 
-title | 
-description | 
-genre | 
-duration | 
-year |
-artist_id | 
-img_url |
-
-### Playlists
-Column | Data Type | Details |
----| ---| ---|
-id | 
-title | 
-description | 
-genre | 
-duration | 
-year |
-artist_id | 
-img_url |
-
+id | integer | required, primary key
+title | string | required, indexed
+description | text | 
+genre | string |
+duration | integer |
+user_id | integer | required
+img_url | string |
 
 ### Playlist Follows
 Column | Data Type | Details |
 ---| ---| ---|
-id | 
-title | 
-description | 
-genre | 
-duration | 
-year |
-artist_id | 
-img_url |
-
-### Friend Additions
-Column | Data Type | Details |
----| ---| ---|
-id | 
-title | 
-description | 
-genre | 
-duration | 
-year |
-artist_id | 
-img_url |
+id | integer | required, primary key
+playlist_id | required, indexed
+user_id | required, indexed
 
 ### Friend Lists
 Column | Data Type | Details |
 ---| ---| ---|
-id | 
-title | 
-description | 
-genre | 
-duration | 
-year |
-artist_id | 
-img_url |
+id | integer | required, primary key
+owner_id | required, indexed
+
+### Friend Additions
+Column | Data Type | Details |
+---| ---| ---|
+id | integer | required, primary key
+friend_list_id | required, indexed
+user_id | required, indexed
+
