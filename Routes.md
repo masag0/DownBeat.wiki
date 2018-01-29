@@ -21,6 +21,10 @@
 * `GET /api/users/:userId`
 * `POST /api/users`
 
+### Sessions
+* `POST /api/sessions`
+* `DELETE /api/sessions`
+
 ### Playlists
 * `GET /api/users/:userId/playlists`
 * `GET /api/playlists/:playlistId`
@@ -48,6 +52,5 @@
 * `GET /api/songs/:songId`
 * `GET /api/playlists/:playlistId/songs`
 
-### Sessions
-* `POST /api/sessions`
-* `DELETE /api/sessions`
+### Search
+* `GET /api/search/?query=<query_string>`
