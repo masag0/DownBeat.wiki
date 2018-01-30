@@ -1,2 +1,5 @@
+### Splash
+![](https://github.com/masag0/DownBeat/blob/master/app/assets/images/SplashPage.png)
+
 ### Browse
 ![](https://github.com/masag0/DownBeat/raw/master/app/assets/images/Browse.png)
