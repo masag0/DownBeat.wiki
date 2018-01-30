@@ -57,6 +57,13 @@ id | integer | required, primary key
 playlist_id | required, indexed
 user_id | required, indexed
 
+### Playlist Songs
+Column | Data Type | Details |
+---| ---| ---|
+id | integer | required, primary key
+playlist_id | required, indexed
+song_id | required, indexed
+
 ### Friend Lists
 Column | Data Type | Details |
 ---| ---| ---|
@@ -69,4 +76,6 @@ Column | Data Type | Details |
 id | integer | required, primary key
 friend_list_id | required, indexed
 user_id | required, indexed
+
+
 
