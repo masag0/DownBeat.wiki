@@ -1,3 +1,14 @@
+### Users
+Column | Data Type | Details |
+---| ---| ---|
+id | integer | required, primary key
+name | string | required, indexed
+session_token | string | required, indexed
+password_digest | string | required
+email | string | required
+img_url | string |
+
+
 ### Artists
 Column | Data Type | Details |
 ---| ---| ---|
