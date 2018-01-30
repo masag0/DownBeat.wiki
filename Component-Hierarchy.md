@@ -9,10 +9,13 @@
   * FooterAudioPlayer
   * MainPage
 
-## Session
+## Splash
 
-* SessionFormContainer
-  * SessionForm
+* LoginFormContainer
+  * LoginForm
+* SignupFormContainer
+  * SignupForm
+* Splash
 
 ## Browse
 
