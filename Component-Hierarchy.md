@@ -7,7 +7,17 @@
   * LeftNav
   * RightNav
   * FooterAudioPlayer
-  * MainPage
+  * MainPage 
+    Depends on route:
+    * Browse
+      * Category Nav
+      * Featured Scroll
+      * Genres And Moods
+    * User
+    * Search Index
+    * Playlist
+    * Album
+    * Artist
 
 ## Splash
 
