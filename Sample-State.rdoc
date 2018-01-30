@@ -43,9 +43,12 @@
     playlistForm: ["playlist title cannot be blank"],
   },
   session: {
-    id: 57,
-    username: "guest",
-    img_url: "https://facebook.com/something"
+    currentUser : {
+      id: 57,
+      username: "guest",
+      img_url: "https://facebook.com/something",
+      friend_list_id: 2
+    }
   },
   playing: {
     songId: 3,
