@@ -1,38 +1,53 @@
 {
   entities: {
     playlists: {
-      id: 5,
-      author: 'Eddy',
-      followers: ['user1', 'user2'],
-      song_ids: ['3', '200', '13'],
-      description: 'this playlist is awesome',
-      song_count: 10,
-      follower_count: 5
+      5: {
+        id: 5,
+        author: 'Eddy',
+        followers: ['user1', 'user2'],
+        song_ids: ['3', '200', '13'],
+        description: 'this playlist is awesome',
+        song_count: 10,
+        follower_count: 5
+      }
     },
     artists: {
-      id: 3
-      name: 'Snarky Puppy',
-      album_ids: ['1','5','20'],
-      genres: ['jazz','instrumental','fusion'],
-      image_url: 'http://someimageurl.com'
+      3: {
+        id: 3
+        name: 'Snarky Puppy',
+        album_ids: ['1','5','20'],
+        genres: ['jazz','instrumental','fusion'],
+        image_url: 'http://someimageurl.com'
+      }
     },
     albums: {
-      id: 10,
-      title: 'We Like It Here',
-      artist: 'Snarky Puppy',
-      genres: ['jazz','instrumental','fusion'],
-      song_ids: [3,6,200],
-      year: 2014,
-      image_url: 'http://someimageurl.com',
-      count: 10
+      10: {
+        id: 10,
+        title: 'We Like It Here',
+        artist: 'Snarky Puppy',
+        genres: ['jazz','instrumental','fusion'],
+        song_ids: [3,6,200],
+        year: 2014,
+        image_url: 'http://someimageurl.com',
+        count: 10
+      }
     },
     songs: {
-      id: 200,
-      title: 'Shofukan',
-      genres: ['jazz','instrumental','fusion'],
-      artist: 'Snarky Puppy',
-      length: '5:00',
-      track_num: 1
+      200: {
+        id: 200,
+        title: 'Shofukan',
+        genres: ['jazz','instrumental','fusion'],
+        artist: 'Snarky Puppy',
+        length: '5:00',
+        track_num: 1
+      }
+    },
+    users: {
+      1: {
+        id: 1,
+        username: guest,
+        img_url: someimgurl
+      }
     }
   },
   ui: {
