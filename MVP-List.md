@@ -31,7 +31,7 @@
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-## Following Playlists/
+## Following Playlists
 * Users can follow or unfollow other users' playlists
 * Followed playlists will appear in their playlists along with their own playlists
 * Adequate styling
